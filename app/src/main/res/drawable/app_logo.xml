@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal, modern monogram-style logo -->
+    <path
+        android:fillColor="#121212"
+        android:pathData="M12,12h84v84h-84z"
+        android:fillAlpha="0.08"/>
+    <path
+        android:fillColor="#121212"
+        android:pathData="M32,32h44a10,10 0 0 1 0,20h-26v24h-18z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,40h20a4,4 0 0 1 0,8h-20z"
+        android:fillAlpha="0.85"/>
+</vector>
